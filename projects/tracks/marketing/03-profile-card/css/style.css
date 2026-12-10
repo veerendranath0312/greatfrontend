@@ -25,7 +25,7 @@ body {
   flex-direction: column;
   align-items: center;
   padding: 200px 0;
-  background: linear-gradient(to bottom, #f9fafb, #d2d6db);
+  background: linear-gradient(160deg, #f9fafb 10%, #d2d6db);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
