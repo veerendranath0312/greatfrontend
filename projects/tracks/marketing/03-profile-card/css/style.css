@@ -92,8 +92,9 @@ body {
   background-color: #4338ca;
   color: #fff;
   font-family: inherit;
-  font-weight: 600;
+  font-weight: 500;
   font-size: 16px;
+  line-height: 24px;
   box-shadow:
     0px 1px 2px 0 rgb(0 0 0 / 0.06),
     0px 1px 3px 0 rgb(0 0 0 / 0.1);
@@ -107,11 +108,17 @@ body {
 }
 
 .card-social-links .card-social-icons > :is(ion-icon, svg) {
+  --icon-size: 19px;
   box-sizing: content-box;
-  width: 20px;
-  height: 20px;
-  padding: 8px;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  padding: calc((36px - var(--icon-size)) / 2);
   color: #4338ca;
+}
+
+.card-social-links .card-social-icons > ion-icon[name="logo-linkedin"],
+.card-social-links .card-social-icons > ion-icon[name="logo-x"] {
+  --icon-size: 17px;
 }
 
 .credits {
