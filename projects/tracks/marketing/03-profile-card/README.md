@@ -4,6 +4,8 @@
 
 > A pixel-perfect solution to the "Profile Card" challenge from **[Great Frontend Projects](https://www.greatfrontend.com/projects)**.
 
+![Profile Card](./designs/Desktop.jpg)
+
 ## 📄 Description
 
 A clean, reusable profile card component featuring an avatar, name, role, bio, a "Contact me" button, and social media icons.
