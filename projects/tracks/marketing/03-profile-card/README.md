@@ -16,7 +16,7 @@ A clean, reusable profile card component featuring an avatar, name, role, bio, a
 ## ✨ Features
 
 - **Pixel Perfect:** Matches the spacing, typography, and colors of the original design.
-- **Social Icons:** GitHub, LinkedIn, Instagram, and X icons powered by Ionicons.
+- **Social Icons:** Ionicons for GitHub, LinkedIn, and X, plus a custom filled Instagram SVG.
 - **Pure CSS:** No frameworks or libraries—just clean, custom styles.
 
 ## 🛠️ Built With
@@ -30,6 +30,6 @@ A clean, reusable profile card component featuring an avatar, name, role, bio, a
 Although the challenge offered Tailwind as an option, I chose to use **vanilla CSS** to strengthen my understanding of the fundamentals.
 
 - **Layout:** I used nested Flexbox containers with `gap` to stack the details and social links sections consistently.
-- **Icons:** I used Ionicons' web component (`<ion-icon>`) to render the social links instead of custom SVGs.
+- **Icons:** The inline Instagram SVG uses `currentColor` to share the other icons' color.
 - **Typography:** I imported the Noto Sans font from Google Fonts to match the design's typography.
 - **Reset:** I implemented a minimal CSS reset to ensure consistency across browsers.
